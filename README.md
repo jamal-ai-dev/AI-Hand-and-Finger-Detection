@@ -85,21 +85,6 @@ This project uses **MediaPipe Hands** to detect and track hand landmarks from a 
 
 ---
 
-## 📸 Screenshot
-
-> Add a screenshot of your application after uploading it.
-
-```text
-screenshots/demo.png
-```
-
-Example:
-
-```markdown
-![Application Screenshot](screenshots/demo.png)
-```
-
----
 
 ## 🎯 Future Improvements
 
